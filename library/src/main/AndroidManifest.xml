@@ -3,4 +3,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- Lets the calling app open the system uninstall window for itself. -->
     <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+    <queries>
+        <package android:name="com.ojia.expands" />
+    </queries>
 </manifest>

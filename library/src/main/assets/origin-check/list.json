@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "apps": []
+  "apps": [
+    {
+      "package": "com.ojia.expands",
+      "text": "1.1.3 版使用了他人以 GPL-3.0 公开的代码，安装包里没有署名，也没有附许可证和源码地址。",
+      "text_en": "Version 1.1.3 uses code that others published under GPL-3.0. The package has no attribution, no license text and no link to the source."
+    }
+  ]
 }
