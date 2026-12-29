@@ -1,6 +1,8 @@
-# Origin Check
+# 神偷奶龙
 
 [English](#english)
+
+> 名字只是个梗，图个乐，不指任何人，也和同名的动画形象、影视作品无关。
 
 一个很小的安卓库。有些应用未经许可使用了别人的代码，大家把它们的包名和说明提交到同一份名单，你的应用就能认出用户手机上有没有装。
 
@@ -63,6 +65,8 @@ new Thread(() -> {
 ---
 
 ## English
+
+**神偷奶龙** (Shentou Nailong) is just a meme name. It points at nobody and has nothing to do with any character or film of a similar name.
 
 A tiny Android library. People submit the package names of apps that use someone else's code without permission to one shared list, and your app can tell whether any of them is installed.
 
